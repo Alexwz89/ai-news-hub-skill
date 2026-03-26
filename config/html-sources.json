@@ -1,0 +1,52 @@
+{
+  "sources": [
+    {
+      "id": "anthropic-news-html",
+      "name": "Anthropic Newsroom",
+      "url": "https://www.anthropic.com/news",
+      "enabled": true,
+      "priority": true,
+      "topics": ["llm", "ai-agent", "frontier-tech"],
+      "allowed_domains": ["www.anthropic.com", "anthropic.com"],
+      "include_paths": ["/news/"],
+      "title_min_length": 20,
+      "max_articles": 20
+    },
+    {
+      "id": "anthropic-engineering-html",
+      "name": "Anthropic Engineering",
+      "url": "https://www.anthropic.com/engineering",
+      "enabled": true,
+      "priority": true,
+      "topics": ["llm", "ai-agent", "frontier-tech"],
+      "allowed_domains": ["www.anthropic.com", "anthropic.com"],
+      "include_paths": ["/engineering/"],
+      "title_min_length": 15,
+      "max_articles": 20
+    },
+    {
+      "id": "claude-blog-html",
+      "name": "Claude Blog",
+      "url": "https://claude.com/blog",
+      "enabled": true,
+      "priority": true,
+      "topics": ["llm", "ai-agent", "frontier-tech"],
+      "allowed_domains": ["claude.com", "www.claude.com"],
+      "include_paths": ["/blog"],
+      "title_min_length": 12,
+      "max_articles": 15
+    },
+    {
+      "id": "llm-stats-ai-news-html",
+      "name": "LLM Stats AI News",
+      "url": "https://llm-stats.com/ai-news",
+      "enabled": true,
+      "priority": false,
+      "topics": ["llm", "frontier-tech"],
+      "allowed_domains": ["llm-stats.com", "www.llm-stats.com"],
+      "include_paths": ["/ai-news"],
+      "title_min_length": 12,
+      "max_articles": 12
+    }
+  ]
+}

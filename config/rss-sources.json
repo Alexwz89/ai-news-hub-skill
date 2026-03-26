@@ -1,0 +1,299 @@
+{
+  "sources": [
+    {
+      "id": "simonwillison-rss",
+      "name": "Simon Willison",
+      "url": "https://simonwillison.net/atom/everything/",
+      "enabled": true,
+      "priority": true,
+      "topics": ["llm", "ai-agent", "frontier-tech"]
+    },
+    {
+      "id": "huggingface-rss",
+      "name": "Hugging Face Blog",
+      "url": "https://huggingface.co/blog/feed.xml",
+      "enabled": true,
+      "priority": true,
+      "topics": ["llm", "ai-agent"]
+    },
+    {
+      "id": "openai-rss",
+      "name": "OpenAI Blog",
+      "url": "https://openai.com/blog/rss.xml",
+      "enabled": true,
+      "priority": true,
+      "topics": ["llm", "ai-agent", "frontier-tech"]
+    },
+    {
+      "id": "lilian-rss",
+      "name": "Lil'Log (Lilian Weng)",
+      "url": "https://lilianweng.github.io/index.xml",
+      "enabled": true,
+      "priority": false,
+      "topics": ["llm", "frontier-tech"]
+    },
+    {
+      "id": "synced-rss",
+      "name": "机器之心 Synced",
+      "url": "https://www.jiqizhixin.com/rss",
+      "enabled": false,
+      "priority": true,
+      "topics": ["llm", "ai-agent", "frontier-tech"]
+    },
+    {
+      "id": "infoq-rss",
+      "name": "InfoQ 中文",
+      "url": "https://www.infoq.cn/feed",
+      "enabled": false,
+      "priority": false,
+      "topics": ["frontier-tech"]
+    },
+    {
+      "id": "mit-tech-review-rss",
+      "name": "MIT Technology Review",
+      "url": "https://www.technologyreview.com/feed",
+      "enabled": true,
+      "priority": true,
+      "topics": ["llm", "ai-agent", "frontier-tech"]
+    },
+    {
+      "id": "nvidia-ai-rss",
+      "name": "NVIDIA AI Blog",
+      "url": "https://blogs.nvidia.com/feed/",
+      "enabled": true,
+      "priority": true,
+      "topics": ["llm", "frontier-tech"]
+    },
+    {
+      "id": "deepmind-rss",
+      "name": "Google DeepMind Blog",
+      "url": "https://deepmind.google/blog/rss.xml",
+      "enabled": true,
+      "priority": true,
+      "topics": ["llm", "frontier-tech"]
+    },
+    {
+      "id": "gemini-rss",
+      "name": "Google Gemini Blog",
+      "url": "https://blog.google/products/gemini/rss/",
+      "enabled": true,
+      "priority": true,
+      "topics": ["llm", "ai-agent", "frontier-tech"]
+    },
+    {
+      "id": "n8n-blog-rss",
+      "name": "n8n Blog",
+      "url": "https://blog.n8n.io/rss/",
+      "enabled": true,
+      "priority": true,
+      "topics": ["ai-agent", "frontier-tech"]
+    },
+    {
+      "id": "36kr-rss",
+      "name": "36Kr",
+      "url": "https://36kr.com/feed",
+      "enabled": true,
+      "priority": false,
+      "topics": ["llm", "ai-agent", "frontier-tech"]
+    },
+    {
+      "id": "qbitai-rss",
+      "name": "量子位",
+      "url": "https://www.qbitai.com/feed",
+      "enabled": true,
+      "priority": false,
+      "topics": ["llm", "ai-agent", "frontier-tech"]
+    },
+
+    {
+      "id": "meta-ai-research-rss",
+      "name": "Meta AI Research",
+      "url": "https://research.facebook.com/feed",
+      "enabled": true,
+      "priority": true,
+      "topics": ["llm", "frontier-tech"]
+    },
+    {
+      "id": "meta-engineering-rss",
+      "name": "Meta Engineering",
+      "url": "https://engineering.fb.com/feed",
+      "enabled": true,
+      "priority": false,
+      "topics": ["llm", "frontier-tech"]
+    },
+    {
+      "id": "google-ai-rss",
+      "name": "Google AI Blog",
+      "url": "https://research.google/blog/rss",
+      "enabled": true,
+      "priority": true,
+      "topics": ["llm", "ai-agent", "frontier-tech"]
+    },
+    {
+      "id": "apple-ml-rss",
+      "name": "Apple ML Research",
+      "url": "https://machinelearning.apple.com/feed.xml",
+      "enabled": false,
+      "priority": true,
+      "topics": ["llm", "frontier-tech"],
+      "_note": "Feed 404 as of 2026-03, no RSS available. Consider adding as HTML source."
+    },
+    {
+      "id": "microsoft-research-rss",
+      "name": "Microsoft Research",
+      "url": "https://www.microsoft.com/en-us/research/feed/",
+      "enabled": true,
+      "priority": true,
+      "topics": ["llm", "ai-agent", "frontier-tech"]
+    },
+    {
+      "id": "aws-ml-rss",
+      "name": "AWS Machine Learning Blog",
+      "url": "https://aws.amazon.com/blogs/machine-learning/feed",
+      "enabled": true,
+      "priority": false,
+      "topics": ["llm", "ai-agent"]
+    },
+    {
+      "id": "amazon-science-rss",
+      "name": "Amazon Science",
+      "url": "https://www.amazon.science/index.rss",
+      "enabled": true,
+      "priority": false,
+      "topics": ["llm", "frontier-tech"]
+    },
+    {
+      "id": "cohere-rss",
+      "name": "Cohere Blog",
+      "url": "https://txt.cohere.ai/rss/",
+      "enabled": true,
+      "priority": false,
+      "topics": ["llm", "ai-agent"]
+    },
+
+    {
+      "id": "sebastian-raschka-rss",
+      "name": "Ahead of AI (Sebastian Raschka)",
+      "url": "https://magazine.sebastianraschka.com/feed",
+      "enabled": true,
+      "priority": true,
+      "topics": ["llm", "frontier-tech"]
+    },
+    {
+      "id": "chip-huyen-rss",
+      "name": "Chip Huyen",
+      "url": "https://huyenchip.com/feed",
+      "enabled": true,
+      "priority": true,
+      "topics": ["llm", "ai-agent"]
+    },
+    {
+      "id": "karpathy-rss",
+      "name": "Andrej Karpathy",
+      "url": "https://karpathy.bearblog.dev/feed/",
+      "enabled": true,
+      "priority": true,
+      "topics": ["llm", "frontier-tech"]
+    },
+    {
+      "id": "ai-snakeoil-rss",
+      "name": "AI Snake Oil (Arvind Narayanan)",
+      "url": "https://aisnakeoil.substack.com/feed",
+      "enabled": true,
+      "priority": false,
+      "topics": ["llm", "frontier-tech"]
+    },
+    {
+      "id": "the-gradient-rss",
+      "name": "The Gradient",
+      "url": "https://thegradient.pub/rss/",
+      "enabled": true,
+      "priority": false,
+      "topics": ["llm", "frontier-tech"]
+    },
+    {
+      "id": "bair-rss",
+      "name": "BAIR Blog (Berkeley AI Research)",
+      "url": "https://bair.berkeley.edu/blog/feed.xml",
+      "enabled": true,
+      "priority": false,
+      "topics": ["llm", "frontier-tech"]
+    },
+
+    {
+      "id": "techcrunch-ai-rss",
+      "name": "TechCrunch AI",
+      "url": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "enabled": true,
+      "priority": true,
+      "topics": ["llm", "ai-agent", "frontier-tech"]
+    },
+    {
+      "id": "theverge-ai-rss",
+      "name": "The Verge AI",
+      "url": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
+      "enabled": true,
+      "priority": true,
+      "topics": ["llm", "ai-agent", "frontier-tech"]
+    },
+    {
+      "id": "venturebeat-ai-rss",
+      "name": "VentureBeat AI",
+      "url": "https://venturebeat.com/category/ai/feed/",
+      "enabled": true,
+      "priority": false,
+      "topics": ["llm", "ai-agent", "frontier-tech"]
+    },
+    {
+      "id": "arstechnica-ai-rss",
+      "name": "Ars Technica AI",
+      "url": "https://arstechnica.com/ai/feed/",
+      "enabled": true,
+      "priority": false,
+      "topics": ["llm", "frontier-tech"]
+    },
+    {
+      "id": "wired-ai-rss",
+      "name": "Wired AI",
+      "url": "https://www.wired.com/feed/tag/ai/latest/rss",
+      "enabled": true,
+      "priority": false,
+      "topics": ["llm", "frontier-tech"]
+    },
+
+    {
+      "id": "huxiu-rss",
+      "name": "虎嗅",
+      "url": "https://www.huxiu.com/rss/0.xml",
+      "enabled": false,
+      "priority": false,
+      "topics": ["llm", "ai-agent", "frontier-tech"]
+    },
+    {
+      "id": "sspai-rss",
+      "name": "少数派",
+      "url": "https://sspai.com/feed",
+      "enabled": false,
+      "priority": false,
+      "topics": ["ai-agent", "frontier-tech"]
+    },
+    {
+      "id": "solidot-rss",
+      "name": "Solidot",
+      "url": "https://www.solidot.org/index.rss",
+      "enabled": false,
+      "priority": false,
+      "topics": ["frontier-tech"]
+    },
+
+    {
+      "id": "arxiv-ai-rss",
+      "name": "arXiv cs.AI+LG+CL",
+      "url": "https://rss.arxiv.org/rss/cs.AI+cs.LG+cs.CL",
+      "enabled": false,
+      "_note": "Feed is very large, causes slow parsing. Enable with caution.",
+      "priority": false,
+      "topics": ["llm", "frontier-tech"]
+    }
+  ]
+}
